@@ -3,7 +3,7 @@
 ### A Speaker-Disjoint Few-Shot Benchmark for Bangla Lip-Reading
 
 This repository accompanies the manuscript **"BanglaLipFS: A Speaker-Disjoint Few-Shot Benchmark for Bangla Lip-Reading with Identity-Suppressed Representation Learning"**, currently **under peer review at
-*IEEE Access***.
+*Wiley Computational Intelligence***.
 
 **Authors:** Shadman Shahriar, Md Rabiul Islam Rabbi, and Riasat Khan
 Department of Electrical and Computer Engineering, North South University,
@@ -56,7 +56,7 @@ upon publication):
 @article{banglalipfs2026,
   title   = {BanglaLipFS: A Speaker-Disjoint Few-Shot Benchmark for Bangla Lip-Reading with Identity-Suppressed Representation Learning},
   author  = {Shahriar, Shadman and Rabbi, Md Rabiul Islam and Khan, Riasat},
-  journal = {IEEE Access},
+  journal = {Wiley Computational Intelligenc},
   year    = {2026},
   note    = {Manuscript under review}
 }
